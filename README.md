@@ -81,4 +81,4 @@ Os testes são manuais e estão descritos em [`docs/TESTES.md`](docs/TESTES.md).
 
 ---
 
-Desenvolvido por [Maria Brito](https://mariabdev.netlify.app/)
+Desenvolvido por [Maria Brito](https://dudabrito.netlify.app/)
