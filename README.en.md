@@ -81,4 +81,4 @@ Tests are manual and described in [`docs/TESTES.md`](docs/TESTES.md), in Portugu
 
 ---
 
-Developed by [Maria Brito](https://dudabrito.netlify.app/)
+Developed by [Duda P. Brito](https://dudabrito.netlify.app/)
